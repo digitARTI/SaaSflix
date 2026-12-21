@@ -9,6 +9,7 @@
   },
   "dependencies": {
     "@saasflix/contracts": "workspace:*",
+    "@saasflix/runtime": "workspace:*",
     "@saasflix/telemetry": "workspace:*"
   },
   "devDependencies": {

@@ -32,6 +32,9 @@
       "@saasflix/telemetry": [
         "packages/telemetry/src/index.ts"
       ],
+      "@saasflix/runtime": [
+        "packages/runtime/src/index.ts"
+      ],
       "@saasflix/security": [
         "packages/security/src/index.ts"
       ],

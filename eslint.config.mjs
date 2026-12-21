@@ -33,6 +33,12 @@ export default [
     }
   },
   {
+    files: ['apps/*/next-env.d.ts'],
+    rules: {
+      '@typescript-eslint/triple-slash-reference': 'off'
+    }
+  },
+  {
     files: ['**/*.mjs'],
     rules: {
       '@typescript-eslint/no-unsafe-assignment': 'off',
