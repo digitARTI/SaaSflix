@@ -1,0 +1,27 @@
+{
+  "name": "@saasflix/runtime",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "staging:check-env": "tsx src/cli/check-env.ts",
+    "staging:migrate": "tsx src/cli/migrate.ts",
+    "staging:seed": "tsx src/cli/seed.ts",
+    "staging:smoke": "tsx src/cli/smoke.ts"
+  },
+  "dependencies": {
+    "@saasflix/config": "workspace:*",
+    "@saasflix/contracts": "workspace:*",
+    "@saasflix/domain-identity": "workspace:*",
+    "@saasflix/security": "workspace:*",
+    "@saasflix/telemetry": "workspace:*",
+    "bullmq": "^5.76.1",
+    "ioredis": "^5.10.1",
+    "pg": "^8.20.0"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.20.0",
+    "tsx": "^4.19.4"
+  }
+}

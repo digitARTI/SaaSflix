@@ -8,7 +8,12 @@
     "typecheck": "tsc --noEmit -p tsconfig.typecheck.json",
     "test": "vitest run",
     "check": "pnpm lint && pnpm typecheck && pnpm test",
-    "staging:check-env": "node -e \"import('@saasflix/config').then(m=>m.parseStagingEnv(process.env));console.log('staging env ok')\""
+    "staging:check-env": "pnpm --filter @saasflix/runtime staging:check-env",
+    "staging:migrate": "pnpm --filter @saasflix/runtime staging:migrate",
+    "staging:seed": "pnpm --filter @saasflix/runtime staging:seed",
+    "staging:smoke": "pnpm --filter @saasflix/runtime staging:smoke",
+    "compose:staging:build": "docker compose -f infra/docker/docker-compose.staging.yml build",
+    "compose:staging:up": "docker compose -f infra/docker/docker-compose.staging.yml up -d"
   },
   "devDependencies": {
     "@eslint/js": "^9.25.0",

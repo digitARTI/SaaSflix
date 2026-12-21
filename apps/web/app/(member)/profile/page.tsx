@@ -1,15 +1,5 @@
-import { assertSurfaceAccess } from '@saasflix/security';
-import type { UserAccount } from '@saasflix/domain-identity';
-
-const actor: UserAccount = {
-  userId: '22222222-2222-2222-2222-222222222222',
-  email: 'member@saasflix.local',
-  roles: ['member'],
-  plan: 'pro',
-  mfaEnabled: true
-};
+import { MemberSurfacePage } from '../surface-page';
 
 export default function ProfilePage() {
-  const allowed = assertSurfaceAccess(actor, 'member');
-  return <main>{allowed ? 'Member surface: profile (M12 scaffold).' : 'Sign-in required.'}</main>;
+  return <MemberSurfacePage label="profile" />;
 }

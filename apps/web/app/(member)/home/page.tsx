@@ -1,16 +1,5 @@
-import { assertSurfaceAccess } from '@saasflix/security';
-import type { UserAccount } from '@saasflix/domain-identity';
-
-const exampleMember: UserAccount = {
-  userId: '22222222-2222-2222-2222-222222222222',
-  email: 'member@saasflix.local',
-  roles: ['member'],
-  plan: 'base',
-  mfaEnabled: false
-};
+import { MemberSurfacePage } from '../surface-page';
 
 export default function MemberHomePage() {
-  const allowed = assertSurfaceAccess(exampleMember, 'member');
-
-  return <main>{allowed ? 'Member shell home (M1 authz scaffold).' : 'Sign-in required.'}</main>;
+  return <MemberSurfacePage label="home" />;
 }
